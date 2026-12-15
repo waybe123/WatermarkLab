@@ -1,0 +1,102 @@
+{
+  "lsb": {
+    "ber": {
+      "clean": 0.0,
+      "resize": 0.5299479166666667,
+      "crop": 0.47265625,
+      "brightness": 0.46875,
+      "JPEG": 0.48697916666666663,
+      "PNG": 0.0
+    },
+    "psnr": 65.0529093352462,
+    "ssim": 0.9999966269228664,
+    "median_ms": 0.1593999331817031,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fpr": 0.0,
+    "auc": 1.0,
+    "limit": 0.7857152857142857
+  },
+  "spatial": {
+    "ber": {
+      "clean": 0.0,
+      "resize": 0.5052083333333333,
+      "crop": 0.4791666666666667,
+      "brightness": 0.009114583333333332,
+      "JPEG": 0.0026041666666666665,
+      "PNG": 0.0
+    },
+    "psnr": 42.69250014437472,
+    "ssim": 0.999430218062878,
+    "median_ms": 0.06649998249486089,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fpr": 0.0,
+    "auc": 1.0,
+    "limit": 0.7916676666666667
+  },
+  "dct": {
+    "ber": {
+      "clean": 0.0,
+      "resize": 0.4088541666666667,
+      "crop": 0.49739583333333337,
+      "brightness": 0.0,
+      "JPEG": 0.013020833333333332,
+      "PNG": 0.0
+    },
+    "psnr": 42.60088196189507,
+    "ssim": 0.9994321197092637,
+    "median_ms": 0.10139995720237494,
+    "precision": 0.9142857142857143,
+    "recall": 1.0,
+    "fpr": 0.09375,
+    "auc": 1.0,
+    "limit": 0.7797629047619048
+  },
+  "dwt": {
+    "ber": {
+      "clean": 0.0,
+      "resize": 0.4921875,
+      "crop": 0.47135416666666663,
+      "brightness": 0.83203125,
+      "JPEG": 0.0,
+      "PNG": 0.0
+    },
+    "psnr": 42.674033075443695,
+    "ssim": 0.9994525809375356,
+    "median_ms": 0.1277499832212925,
+    "precision": 0.9411764705882353,
+    "recall": 1.0,
+    "fpr": 0.0625,
+    "auc": 1.0,
+    "limit": 0.7797629047619048
+  },
+  "cpu": {
+    "neural_ber": 0.2353515625,
+    "psnr": 21.99556541442871,
+    "loss": 0.5041130781173706,
+    "batch_ms": 5.539999983739108
+  },
+  "cuda": {
+    "neural_ber": 0.2158203125,
+    "psnr": 21.994731903076172,
+    "loss": 0.5041130781173706,
+    "batch_ms": 0.5772500298917294
+  },
+  "generation_ms_0": 4.057644000276923,
+  "generation_ms_2": 3.9140320010483265,
+  "text": {
+    "precision": 0.9259259259259259,
+    "recall": 1.0,
+    "fpr": 0.08,
+    "auc": 1.0,
+    "limit": 1.017535331701314,
+    "truncated_recall": 1.0,
+    "edited_recall": 1.0,
+    "example": "the trees small bird cross while the sun trees through the trees blue sky turns opens gold while the sun falls while trees garden opens touches the sky turns gold as the clouds cross the blue sun at sun follows follows trees clouds garden sunrise and a light turns opens hill while slowly past small bird rests sky a quiet breeze moves through the clouds cross flows moves through the sun falls rests cross the path through the hill while the sun falls and a quiet breeze moves through the trees while the trees through to sun to small bird touches garden opens and a quiet breeze moves and the trees to the sky turns the trees bird touches village"
+  },
+  "verify_ms": 0.1310950005427003,
+  "tamper_rejected": true,
+  "peak_ram": 1416736768,
+  "peak_cuda": 8937984
+}
